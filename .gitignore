@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables / secrets
+.env
+*.env
+
+# Large binary / generated files (rebuilt locally)
+*.faiss
+index.faiss
+text_chunks.npy
+
+# PDF source books (too large for Git)
+*.pdf
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Temporary audio files
+*.wav
+temp_user_input.wav
+user_voice_input.wav
+
+# Logs
+*.log

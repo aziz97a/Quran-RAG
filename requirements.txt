@@ -1,0 +1,27 @@
+# Core AI / Embeddings
+InstructorEmbedding
+faiss-cpu          # or faiss-gpu if you have CUDA
+sentence-transformers
+
+# PDF Parsing & OCR
+pdfplumber
+pytesseract
+Pillow              # PIL
+
+# Arabic text processing
+arabic-reshaper
+python-bidi
+
+# Voice assistant (main.py)
+openai
+sounddevice
+numpy
+scipy
+python-dotenv
+
+# Local LLM client (query_and_answer.py)
+ollama
+
+# PyTorch — install separately with the appropriate CUDA version:
+# https://pytorch.org/get-started/locally/
+# torch
