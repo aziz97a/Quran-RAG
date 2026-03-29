@@ -1,3 +1,6 @@
+# Project-specific exclusions
+main.py
+
 # Python
 __pycache__/
 *.py[cod]
